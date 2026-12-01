@@ -91,8 +91,13 @@ export default function CardTrendVsKpiPage() {
             trend.
           </p>
           <p>
-            Drop a field into the new Trend axis well, and the card shows a line, column, bar or
-            even a shape map under its number. No SVG measures. No extra visual.
+            For years, I faked this. A card on top, a line chart underneath, the backgrounds set to
+            transparent, and everything nudged pixel by pixel until it looked like one visual. Then
+            someone resized the page, and it fell apart.
+          </p>
+          <p>
+            Now you drop a field into the card&apos;s new Trend axis well, and it draws a line,
+            column, bar or even a shape map under the number. One visual.
           </p>
           <p>So I added one to my flights report. Then I put the old KPI visual right next to it.</p>
           <p>Same measure. Same trend axis. Same 1,851,282 flights.</p>
@@ -204,6 +209,7 @@ export default function CardTrendVsKpiPage() {
               'Label it on the page. "As of 31 July" or "May to July" saves a meeting.',
               'Categories turn one card into a scorecard per group, and sparse data shows up immediately.',
               'Fix formatting in the model, not the visual. Every report inherits it.',
+              'No more stacking a transparent card on a chart. If your report has that trick, this is the replacement.',
             ]}
           />
         </section>
