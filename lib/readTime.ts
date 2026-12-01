@@ -19,4 +19,5 @@ export const readTime: Record<string, string> = {
   'unused-measures-tool': '2 min',
   'agent-built-power-bi-report': '3 min',
   'data-agent-answer-key': '3 min',
+  'card-trend-vs-kpi': '3 min',
 }

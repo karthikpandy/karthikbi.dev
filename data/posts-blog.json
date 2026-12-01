@@ -151,5 +151,14 @@
     "status": "live",
     "date": "2026-11-23",
     "url": "/data-agent-answer-key"
+  },
+  {
+    "slug": "card-trend-vs-kpi",
+    "title": "The KPI Said 76.7%. The New Card Said 74.8%. Both Were Right.",
+    "description": "Power BI's card visual now draws its own trend. I put it next to the KPI visual on 1,851,282 flights — same data, two different big numbers. Here's why.",
+    "tags": ["Power BI"],
+    "status": "live",
+    "date": "2026-11-30",
+    "url": "/card-trend-vs-kpi"
   }
 ]
