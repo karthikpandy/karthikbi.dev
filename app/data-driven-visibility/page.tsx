@@ -112,7 +112,7 @@ export default function DataDrivenVisibilityPage() {
             Bookmark dependency.&quot;
           </p>
           <p>So I built it. Not in a report. In a Fabric App.</p>
-          <p>This is the first of a small series: most-voted Power BI ideas, built.</p>
+          <p>I&apos;ll share a few more of these as short posts.</p>
         </section>
 
         <section className="space-y-3">
