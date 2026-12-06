@@ -80,6 +80,22 @@ function Bullets({ items }: { items: string[] }) {
   )
 }
 
+// Bullets with a bold lead-in sentence
+function LeadBullets({ items }: { items: [string, string][] }) {
+  return (
+    <ul className="space-y-2 pl-0">
+      {items.map(([lead, rest]) => (
+        <li key={lead} className="flex items-start gap-3">
+          <span className="mt-0.5 w-1.5 h-1.5 rounded-full bg-[#7C7BFF] flex-shrink-0" />
+          <span>
+            <strong className="text-gray-900">{lead}</strong> {rest}
+          </span>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
 export default function DataDrivenVisibilityPage() {
   return (
     <PostShell slug="data-driven-visibility">
@@ -178,25 +194,49 @@ export default function DataDrivenVisibilityPage() {
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-base font-semibold text-gray-900 mb-3">The fair trade-off</h2>
-          <p>This is not &quot;reports are dead.&quot;</p>
+          <h2 className="text-base font-semibold text-gray-900 mb-3">My take</h2>
           <p>
-            In an app, I own the code. The testing, the deploys, the edge cases. A report gives you
-            all of that for free, along with a tool every analyst already knows.
+            Fabric Apps don&apos;t replace reports. But they do solve some of the workarounds
+            we&apos;ve lived with in Power BI for years. This was one of them.
           </p>
           <p>
-            But for a behaviour like this, the gap is real. In a report it&apos;s a workaround. In
-            an app it&apos;s an if-statement.
+            If you have Fabric Apps access at work, pick one of your own bookmark mazes and try it
+            in an app. You might be surprised how little code it takes.
           </p>
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-base font-semibold text-gray-900 mb-3">Caveats</h2>
-          <Bullets
+          <h2 className="text-base font-semibold text-gray-900 mb-3">If you try it</h2>
+          <p>
+            The app was written entirely by an agent. That&apos;s fine, but it changes how you
+            work:
+          </p>
+          <LeadBullets
             items={[
-              'One page, three rules, one dataset.',
-              'Rules are hard-coded thresholds. Real ones would come from the business, not from me.',
-              "Fabric Apps are built by developers. This isn't a self-service feature.",
+              [
+                'Keep it in Git.',
+                'Commit after every change. When the agent breaks something, and it will, rollback is one command.',
+              ],
+              [
+                'Use a second agent to review the code.',
+                'Not the one that wrote it. A fresh pair of eyes catches what the author keeps missing.',
+              ],
+              [
+                'Do it systematically, not one-off.',
+                'Same steps every time: build, review, test, deploy.',
+              ],
+              [
+                'Test against an answer key.',
+                'Pick a few numbers you know are right (mine was 74.8% on time) and check them after every change.',
+              ],
+              [
+                'Keep the logic in the model.',
+                'Let the semantic model do the maths; the app just shows it. That way every report and app agrees.',
+              ],
+              [
+                'Put the rules in one place.',
+                'My thresholds live in one config object, so changing 70% to 75% is one line, not a hunt.',
+              ],
             ]}
           />
         </section>
@@ -205,9 +245,8 @@ export default function DataDrivenVisibilityPage() {
           <h2 className="text-base font-semibold text-gray-900 mb-3">What I take from this</h2>
           <Bullets
             items={[
-              'Some of the most-voted report ideas are behaviours, not visuals. Apps make behaviours cheap.',
-              'Show the rules on the page. A panel that appears without explanation is just as confusing as one that never appears.',
-              "Quiet by default, loud when it matters. That's a design choice, not a feature.",
+              'Some of the most-voted Power BI ideas are already possible today, just not in a report.',
+              'Show the rules on the page, so people know why a panel appeared.',
             ]}
           />
         </section>
