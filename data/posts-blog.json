@@ -163,7 +163,7 @@
   },
   {
     "slug": "data-driven-visibility",
-    "title": "A Page That Only Speaks Up When Something's Wrong",
+    "title": "A Page That Speaks Up When Something's Wrong",
     "description": "Hiding a visual based on the data is one of Power BI's most-voted ideas. In a Fabric App it's an if-statement. Here's the page I built on 1,851,282 flights.",
     "tags": ["Power BI", "Microsoft Fabric"],
     "status": "live",

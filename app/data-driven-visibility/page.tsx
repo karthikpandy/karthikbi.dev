@@ -3,7 +3,7 @@ import PostShell from '@/components/PostShell'
 
 const IMG = '/blog/data-driven-visibility'
 
-const TITLE = "A Page That Only Speaks Up When Something's Wrong"
+const TITLE = "A Page That Speaks Up When Something's Wrong"
 const DESCRIPTION =
   "Hiding a visual based on the data is one of Power BI's most-voted ideas. In a Fabric App it's an if-statement. Here's the page I built on 1,851,282 flights."
 const OG_ALT =
