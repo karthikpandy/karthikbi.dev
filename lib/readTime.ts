@@ -21,4 +21,5 @@ export const readTime: Record<string, string> = {
   'data-agent-answer-key': '3 min',
   'card-trend-vs-kpi': '3 min',
   'data-driven-visibility': '3 min',
+  'small-files-daily-loads': '3 min',
 }

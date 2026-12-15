@@ -169,5 +169,14 @@
     "status": "live",
     "date": "2026-12-06",
     "url": "/data-driven-visibility"
+  },
+  {
+    "slug": "small-files-daily-loads",
+    "title": "Same 1.85M Rows, 276 Files Instead of 9. My Query Got 10x Slower.",
+    "description": "I loaded the same flights data once, then again day by day like a real pipeline. Same rows, 276 files instead of 9, and a query about 10x slower. One command fixed it.",
+    "tags": ["Microsoft Fabric"],
+    "status": "live",
+    "date": "2026-12-14",
+    "url": "/small-files-daily-loads"
   }
 ]
