@@ -22,4 +22,5 @@ export const readTime: Record<string, string> = {
   'card-trend-vs-kpi': '3 min',
   'data-driven-visibility': '3 min',
   'small-files-daily-loads': '3 min',
+  'direct-lake-overwrite-cold-cache': '3 min',
 }

@@ -178,5 +178,14 @@
     "status": "live",
     "date": "2026-12-14",
     "url": "/small-files-daily-loads"
+  },
+  {
+    "slug": "direct-lake-overwrite-cold-cache",
+    "title": "Same Data, Same Refresh. Overwrite Made My Model Forget Everything.",
+    "description": "Append kept my Direct Lake model warm. Overwriting identical data wiped it. One small query after the refresh brought it back.",
+    "tags": ["Microsoft Fabric", "Direct Lake", "Performance"],
+    "status": "live",
+    "date": "2026-12-22",
+    "url": "/direct-lake-overwrite-cold-cache"
   }
 ]
